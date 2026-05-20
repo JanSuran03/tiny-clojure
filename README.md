@@ -2,6 +2,8 @@
 
 Native implementation of a very small subset of Clojure on top of LLVM.
 
+The repository is available at: https://github.com/JanSuran03/tiny-clojure
+
 ## Building TinyClojure
 
 ### Dependencies:
